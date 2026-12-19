@@ -3,7 +3,7 @@
 
 package:
   name: r-dtangle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 76b3c1fb32082ed18c72c0c3d93658b7696b93921a80d32f410d51a1d679707b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
